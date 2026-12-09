@@ -7,7 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`langgenius/dify-plugin-daemon:0.6.16-local` moved to `langgenius/dify-plugin-daemon:0.6.17-local`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+
+### Security
+
+- **`langgenius/dify-web:1.20.0` was rebuilt upstream**; the pin moved from `sha256:70bfcf68a607…` to `sha256:a233595dd8af…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`langgenius/dify-agent-local-sandbox:1.20.0` was rebuilt upstream**; the pin moved from `sha256:06647550dd4c…` to `sha256:4dfb00dd18f3…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`langgenius/dify-api:1.20.0` was rebuilt upstream**; the pin moved from `sha256:9acb839cd797…` to `sha256:215b4d4cd78a…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`langgenius/dify-agent-backend:1.20.0` was rebuilt upstream**; the pin moved from `sha256:16bb6ccb40e6…` to `sha256:fac2593d4526…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.2.4] - 2026-12-09
 
