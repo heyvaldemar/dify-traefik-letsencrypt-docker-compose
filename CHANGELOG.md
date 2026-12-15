@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.2.7] - 2026-12-15
+
 ### Security
 
 - **`busybox:1.37` was rebuilt upstream**; the pin moved from `sha256:a7dbc319b143…` to `sha256:adfef5f4800c…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -389,7 +393,8 @@ does not cost one there:
 - **The plugin debugging port is not published.** Upstream's compose file
   publishes 5003; a production deployment has no use for it.
 
-[Unreleased]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.6...HEAD
+[Unreleased]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.7...HEAD
+[1.2.7]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.6...v1.2.7
 [1.2.6]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.5...v1.2.6
 [1.2.5]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.4...v1.2.5
 [1.2.4]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.3...v1.2.4
