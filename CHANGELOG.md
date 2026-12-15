@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`busybox:1.37` was rebuilt upstream**; the pin moved from `sha256:a7dbc319b143…` to `sha256:adfef5f4800c…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.2.6] - 2026-12-11
 
