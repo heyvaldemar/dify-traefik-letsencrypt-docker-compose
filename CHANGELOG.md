@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`langgenius/dify-plugin-daemon:0.6.18-local` moved to `langgenius/dify-plugin-daemon:0.6.19-local`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
 
 ## [1.2.10] - 2026-12-18
 
