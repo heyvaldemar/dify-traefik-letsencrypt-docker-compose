@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.2.10] - 2026-12-18
+
 ### Security
 
 - **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:941d9c397e4e…` to `sha256:a1e9a176df27…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -408,7 +412,8 @@ does not cost one there:
 - **The plugin debugging port is not published.** Upstream's compose file
   publishes 5003; a production deployment has no use for it.
 
-[Unreleased]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.9...HEAD
+[Unreleased]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.10...HEAD
+[1.2.10]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.9...v1.2.10
 [1.2.9]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.8...v1.2.9
 [1.2.8]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.7...v1.2.8
 [1.2.7]: https://github.com/heyvaldemar/dify-traefik-letsencrypt-docker-compose/compare/v1.2.6...v1.2.7
